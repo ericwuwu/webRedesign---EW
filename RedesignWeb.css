@@ -1,0 +1,211 @@
+.lobotomyContainer{
+    display: flex;
+    align-items:flex-start;
+    justify-content: center;
+    padding: 20px;
+    background-color: white;
+}
+.lobotomyImg{
+    margin-top:2%;
+}
+.pickimg{
+    font-family:helvetica;
+}   
+.centralImg{
+    margin-top:2%;
+}
+.body{
+    background-image:url("https://i.ebayimg.com/images/g/XuUAAOSw~IBiN43l/s-l1200.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.buttonsContainer{
+    display: flex;
+    gap: 40px;
+    padding: 20px;
+    background-color: white;
+    margin-left:3%;
+    margin-right:3%;
+    justify-content: center;
+    padding-left:3%;
+}
+.bodyContainer{
+    padding: 60px;
+    background-color: white;
+    margin-left:3%;
+    margin-right:3%;
+}
+.button{
+    font-family: Helvetica;
+    font-weight: bolder;
+    font-size: 18px;
+    color: white;
+    padding: 8px 15px;
+    border: 8px ridge #b6dff9;
+    background-color:#6db5e2;
+    transition: background 0.3s;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+.buttons{
+    font-family: Helvetica;
+    font-weight: bolder;
+    font-size: 18px;
+    color: #6db5e2;
+    padding: 8px 15px;
+    border: 8px ridge #b6dff9;
+    background-color: rgb(255, 255, 255);
+    transition: background 0.3s;
+    cursor: pointer;
+    text-decoration: none;
+}
+.buttons:hover{
+    color: white;
+    background-color: #b6dff9;
+}
+.line1{
+    border:8px solid #6db5e2;
+    padding-right:23%;
+}
+.line2{
+    border:8px solid #6db5e2;
+    padding-left:24%;
+}
+.homeYap1{
+    text-align:center;
+    color:#6db5e2;
+    font-size:30px;
+}
+.homeYap2{
+    text-align:center;
+    color:#6db5e2;
+    font-size:28px;
+}
+.review{
+    text-align:center;
+    color:#6db5e2;
+    font-size:25px;
+    border:6px solid #6db5e2;
+    margin-left:43%;
+    margin-right:43%;
+    padding:4px;
+}
+.reviews{
+    text-align:center;
+    color:#6db5e2;
+    font-size:25px;
+}
+
+.img1{
+    width:60%;
+    margin-left:20%;
+    border:6px solid #6db5e2;
+    padding:8px;
+}
+.img2{
+    width:30%;
+    margin-left:35%;
+    border:6px solid #6db5e2;
+    padding:4px;
+}
+.footer{
+    color:rgb(204, 204, 204);
+    text-align:center;
+}
+.docimg1{
+    background-color:#8dacc9;
+    padding: 15px;
+    float:left;
+    margin-right:2%;
+    width:15% ;
+    height:30%;
+    border:6px solid #acacac;
+    margin-left:20%
+}
+.docYap1{
+    text-align:center;
+    color:#6db5e2;
+    font-size:23px;
+    margin-right:37.5%;
+}
+.docYap2{
+    text-align:center;
+    color:#6db5e2;
+    font-size:23px;
+    margin-right:37.5%;
+}
+.docYap3{
+    text-align:center;
+    color:#6db5e2;
+    font-size:23px;
+    margin-right:37.5%;
+}
+.docContainer1{
+    display: flex;
+    align-items:flex-start;
+    justify-content: center;
+    padding: 20px;
+
+}
+.servicesYap1{
+    text-align:center;
+    color:#6db5e2;
+    font-size:30px;
+    font-weight:900;
+}
+.servicesYap2{
+    text-align:center;
+    color:#6db5e2;
+    font-size:23px;
+    margin-right:15%;
+    margin-left:18%;
+    transform:translateY(-20px);
+}
+.email{
+    text-align:center;
+    color:#6db5e2;
+    font-size:20px;
+}
+.emailRow{
+    display: flex;
+    gap: 10px;
+    margin-left:42%;
+}
+.emailInput{
+    margin-top:10px;
+    margin-bottom:10px;
+}
+.contactsYap{
+    text-align:center;
+    color:#6db5e2;
+    font-size:23px;
+    margin-right:15%;
+    margin-left:18%;
+}
+@media(max-width:768px){
+    .lobotomyContainer{
+        display:grid;
+    }
+    .lobotomyImg{
+        width:50%;
+        margin-left:25%;
+    }
+    .pickImg{
+        width:20%;
+        margin-left:40%;
+    }
+    .centralImg{
+        width:50%;
+        margin-left:25%;
+    }
+    .buttonsContainer{
+        display:grid;
+    }
+    .buttons{
+        font-size:12px;
+    }
+    .button{
+        font-size:12px;
+    }
+}
